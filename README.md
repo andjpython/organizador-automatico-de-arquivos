@@ -4,7 +4,7 @@ Aplicativo de terminal em Java 21 que move os arquivos da pasta escolhida para s
 
 ## Executar no Windows
 
-Abra o terminal PowerShell na pasta `organizador`. Compile e inicie o menu interativo.
+Abra o terminal PowerShell na pasta do projeto. Compile e inicie o menu interativo.
 
 ```powershell
 javac -encoding UTF-8 -d bin src/br/com/anderson/organizador/*.java
